@@ -1,0 +1,13 @@
+.topmenu{ display:flex; align-items:center }
+.topmenu ul{ display:flex; gap:12px; margin:0; padding:0; list-style:none; align-items:center }
+.topmenu a{ color:var(--muted); text-decoration:none; padding:6px 8px; border-radius:8px }
+.topmenu a:hover{ color:var(--text); background:rgba(0,0,0,0.03) }
+.has-dropdown{ position:relative }
+.menu-btn{ background:transparent; border:0; padding:6px 8px; display:flex; gap:8px; align-items:center; color:var(--muted); cursor:pointer; border-radius:8px }
+.menu-btn:hover{ color:var(--text); background:rgba(0,0,0,0.03) }
+.menu-btn .chev{ transition: transform 160ms cubic-bezier(.2,.9,.2,1); color:var(--muted) }
+.menu-btn.open .chev{ transform: rotate(180deg) }
+.dropdown{ position:absolute; top:40px; left:0; min-width:160px; background:var(--panel); box-shadow:var(--shadow); border-radius:10px; padding:8px; display:none; flex-direction:column; gap:6px; z-index:60 }
+.dropdown.show{ display:flex }
+.dropdown a{ padding:8px 10px; color:var(--text); text-decoration:none; border-radius:8px }
+.dropdown a:hover{ background:rgba(0,0,0,0.04) }
